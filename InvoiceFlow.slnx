@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="InvoiceFlow.Api/InvoiceFlow.Api.csproj" />
+  <Project Path="InvoiceFlow.Application/InvoiceFlow.Application.csproj" />
+  <Project Path="InvoiceFlow.Domain/InvoiceFlow.Domain.csproj" />
+  <Project Path="InvoiceFlow.Infrastructure/InvoiceFlow.Infrastructure.csproj" />
+  <Project Path="InvoiceFlow.IntegrationTests/InvoiceFlow.IntegrationTests.csproj" />
+  <Project Path="InvoiceFlow.UnitTests/InvoiceFlow.UnitTests.csproj" />
+  <Project Path="InvoiceFlow.Worker/InvoiceFlow.Worker.csproj" />
+</Solution>
